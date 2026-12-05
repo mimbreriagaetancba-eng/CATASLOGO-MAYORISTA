@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón espiga para niños",
+  "linea": "mimbreria",
+  "orden": 232,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 97500,
+      "disponible": true
+    }
+  ]
+}

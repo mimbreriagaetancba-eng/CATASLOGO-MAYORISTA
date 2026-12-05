@@ -1,0 +1,18 @@
+{
+  "nombre": "Bolso de mimbre",
+  "linea": "mimbreria",
+  "orden": 32,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/bolsos-2.jpg",
+    "/fotos/bolsos-3.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 31500,
+      "disponible": true
+    }
+  ]
+}

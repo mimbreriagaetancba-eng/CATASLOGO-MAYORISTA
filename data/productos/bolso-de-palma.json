@@ -1,0 +1,18 @@
+{
+  "nombre": "Bolso de palma",
+  "linea": "mimbreria",
+  "orden": 30,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/bolsos-4.jpg",
+    "/fotos/bolsos-5.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 21750,
+      "disponible": true
+    }
+  ]
+}

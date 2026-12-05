@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón trenza",
+  "linea": "mimbreria",
+  "orden": 213,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 165000,
+      "disponible": true
+    }
+  ]
+}

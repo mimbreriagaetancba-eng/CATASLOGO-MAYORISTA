@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón colgante",
+  "linea": "mimbreria",
+  "orden": 216,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 187500,
+      "disponible": true
+    }
+  ]
+}

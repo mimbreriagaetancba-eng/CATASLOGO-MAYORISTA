@@ -1,0 +1,15 @@
+{
+  "nombre": "Puf de mimbre",
+  "linea": "mimbreria",
+  "orden": 215,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 66750,
+      "disponible": true
+    }
+  ]
+}

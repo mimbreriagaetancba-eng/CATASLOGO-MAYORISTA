@@ -1,0 +1,15 @@
+{
+  "nombre": "Bolso pícnic sin tapa",
+  "linea": "mimbreria",
+  "orden": 33,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 59250,
+      "disponible": true
+    }
+  ]
+}

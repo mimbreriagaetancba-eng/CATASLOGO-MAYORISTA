@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón americano para niños",
+  "linea": "mimbreria",
+  "orden": 231,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 97500,
+      "disponible": true
+    }
+  ]
+}

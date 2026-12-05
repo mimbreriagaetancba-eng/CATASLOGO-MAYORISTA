@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón americano",
+  "linea": "mimbreria",
+  "orden": 211,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 150000,
+      "disponible": true
+    }
+  ]
+}

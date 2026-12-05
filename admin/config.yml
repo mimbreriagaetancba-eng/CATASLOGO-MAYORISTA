@@ -58,6 +58,7 @@ collections:
           - { name: medida, label: Medida, widget: string }
           - { name: precio, label: "Precio mayorista ($)", widget: number, value_type: int, min: 0, required: false }
           - { name: disponible, label: Hay stock, widget: boolean, default: true }
+          - { name: foto, label: "Foto de esta medida o modelo (opcional: si la cargás, la página la muestra al elegir esta opción)", widget: image, required: false, choose_url: false }
       - { name: disponible, label: "Producto con stock (si lo apagás, todo el producto aparece «Sin stock»)", widget: boolean, default: true }
       - name: linea
         label: Línea

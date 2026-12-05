@@ -1,14 +1,14 @@
 {
-  "nombre": "Sillones de mimbre para niños",
+  "nombre": "Bolso de palma con tapa",
   "linea": "mimbreria",
-  "orden": 230,
+  "orden": 31,
   "descripcion": "",
   "disponible": true,
   "fotos": [],
   "medidas": [
     {
-      "medida": "Butaca, americano o espiga",
-      "precio": 97500,
+      "medida": "Unidad",
+      "precio": 44250,
       "disponible": true
     }
   ]

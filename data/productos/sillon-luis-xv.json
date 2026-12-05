@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón Luis XV",
+  "linea": "mimbreria",
+  "orden": 212,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 187500,
+      "disponible": true
+    }
+  ]
+}

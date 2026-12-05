@@ -1,0 +1,15 @@
+{
+  "nombre": "Silla Mar del Plata",
+  "linea": "mimbreria",
+  "orden": 217,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 146250,
+      "disponible": true
+    }
+  ]
+}

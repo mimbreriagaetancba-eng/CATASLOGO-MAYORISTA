@@ -1,0 +1,15 @@
+{
+  "nombre": "Butaca de mimbre para niños",
+  "linea": "mimbreria",
+  "orden": 230,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 97500,
+      "disponible": true
+    }
+  ]
+}

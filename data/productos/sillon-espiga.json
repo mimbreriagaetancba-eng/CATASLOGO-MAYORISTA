@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillón espiga",
+  "linea": "mimbreria",
+  "orden": 214,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 180000,
+      "disponible": true
+    }
+  ]
+}

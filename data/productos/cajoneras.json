@@ -5,8 +5,8 @@
   "descripcion": "",
   "disponible": true,
   "fotos": [
-    "/fotos/cajoneras-1.jpg",
     "/fotos/cajoneras-2.jpg",
+    "/fotos/cajoneras-1.jpg",
     "/fotos/cajoneras-3.jpg",
     "/fotos/cajoneras-4.jpg"
   ],
@@ -14,17 +14,20 @@
     {
       "medida": "2 cajones",
       "precio": 74250,
-      "disponible": true
+      "disponible": true,
+      "foto": "/fotos/cajoneras-2.jpg"
     },
     {
       "medida": "3 cajones",
       "precio": 90000,
-      "disponible": true
+      "disponible": true,
+      "foto": "/fotos/cajoneras-1.jpg"
     },
     {
       "medida": "4 cajones",
       "precio": 112500,
-      "disponible": true
+      "disponible": true,
+      "foto": "/fotos/cajoneras-3.jpg"
     },
     {
       "medida": "6 cajones",
@@ -34,7 +37,8 @@
     {
       "medida": "Cajón de mimbre suelto",
       "precio": 29250,
-      "disponible": true
+      "disponible": true,
+      "foto": "/fotos/cajoneras-4.jpg"
     },
     {
       "medida": "Cajón de junco",
