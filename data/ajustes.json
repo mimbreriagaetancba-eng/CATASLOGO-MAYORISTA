@@ -1,0 +1,16 @@
+{
+ "marca": "Mimbrería Gaetán",
+ "direccion": "Humberto Primo 20 · Córdoba",
+ "telefono": "351 707-2424",
+ "whatsapp": "5493517072424",
+ "descuento": 25,
+ "sena": 30,
+ "vigencia": "Diciembre 2026",
+ "condiciones": [
+  "Fabricamos a pedido: el plazo de entrega depende de la cantidad, en promedio entre 10 y 20 días.",
+  "El envío corre por cuenta del cliente y se despacha por la empresa que elijas (Andreani, Correo Argentino, Via Cargo, etc.).",
+  "Trabajamos con fibras naturales: los colores y tonos pueden variar de una pieza a otra, igual que leves diferencias de medida.",
+  "Los pagos se coordinan aparte, por WhatsApp: este catálogo no cobra nada.",
+  "Precios sujetos a modificación."
+ ]
+}

@@ -1,0 +1,1455 @@
+{
+ "productos": [
+  {
+   "nombre": "Bandejas de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/bandejas-de-mimbre-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Mini 20 × 35 cm",
+     "precio": 15000,
+     "disponible": true
+    },
+    {
+     "medida": "Chica 25 × 40 cm",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediana 30 × 45 cm",
+     "precio": 22000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande 35 × 50 cm",
+     "precio": 26000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Baúles de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/baules-de-mimbre-1.jpg",
+    "/fotos/baules-de-mimbre-2.jpg",
+    "/fotos/baules-de-mimbre-3.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "50 cm",
+     "precio": 95000,
+     "disponible": true
+    },
+    {
+     "medida": "60 cm",
+     "precio": 110000,
+     "disponible": true
+    },
+    {
+     "medida": "70 cm",
+     "precio": 120000,
+     "disponible": true
+    },
+    {
+     "medida": "80 cm",
+     "precio": 130000,
+     "disponible": true
+    },
+    {
+     "medida": "90 cm",
+     "precio": 140000,
+     "disponible": true
+    },
+    {
+     "medida": "1 m",
+     "precio": 150000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bolsos",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/bolsos-1.jpg",
+    "/fotos/bolsos-2.jpg",
+    "/fotos/bolsos-3.jpg",
+    "/fotos/bolsos-4.jpg",
+    "/fotos/bolsos-5.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Palma",
+     "precio": 29000,
+     "disponible": true
+    },
+    {
+     "medida": "Palma con tapa",
+     "precio": 59000,
+     "disponible": true
+    },
+    {
+     "medida": "Bolso de mimbre",
+     "precio": 42000,
+     "disponible": true
+    },
+    {
+     "medida": "Pícnic sin tapa",
+     "precio": 79000,
+     "disponible": true
+    },
+    {
+     "medida": "Pícnic con tapa",
+     "precio": 85000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Biombo de madera y junco",
+   "linea": "mimbreria",
+   "descripcion": "Precio por hoja.",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Hoja de 0,50 × 1,80 m",
+     "precio": 49000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cajoneras",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/cajoneras-1.jpg",
+    "/fotos/cajoneras-2.jpg",
+    "/fotos/cajoneras-3.jpg",
+    "/fotos/cajoneras-4.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "2 cajones",
+     "precio": 99000,
+     "disponible": true
+    },
+    {
+     "medida": "3 cajones",
+     "precio": 120000,
+     "disponible": true
+    },
+    {
+     "medida": "4 cajones",
+     "precio": 150000,
+     "disponible": true
+    },
+    {
+     "medida": "6 cajones",
+     "precio": 195000,
+     "disponible": true
+    },
+    {
+     "medida": "Cajón de mimbre suelto",
+     "precio": 39000,
+     "disponible": true
+    },
+    {
+     "medida": "Cajón de junco",
+     "precio": 35000,
+     "disponible": true
+    },
+    {
+     "medida": "Cajón de junco con tapa",
+     "precio": 39000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canastos de ropa de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/canastos-de-ropa-de-mimbre-1.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-2.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-3.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-4.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-5.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Redondo 30 × 55 cm",
+     "precio": 69000,
+     "disponible": true
+    },
+    {
+     "medida": "Redondo 40 × 65 cm",
+     "precio": 79000,
+     "disponible": true
+    },
+    {
+     "medida": "Rectangular 35 × 35 × 55 cm",
+     "precio": 89000,
+     "disponible": true
+    },
+    {
+     "medida": "Rectangular 45 × 25 × 55 cm",
+     "precio": 89000,
+     "disponible": true
+    },
+    {
+     "medida": "Rectangular 40 × 40 × 65 cm",
+     "precio": 95000,
+     "disponible": true
+    },
+    {
+     "medida": "Esquinero",
+     "precio": 89000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canastos de ropa de junco",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/canastos-de-ropa-de-junco-1.jpg",
+    "/fotos/canastos-de-ropa-de-junco-2.jpg",
+    "/fotos/canastos-de-ropa-de-junco-3.jpg",
+    "/fotos/canastos-de-ropa-de-junco-4.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "40 × 30 × 50 cm",
+     "precio": 49000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 30 × 60 cm",
+     "precio": 55000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 30 × 70 cm",
+     "precio": 59000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canastos ovalados",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/canastos-ovalados-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "35 cm",
+     "precio": 29000,
+     "disponible": true
+    },
+    {
+     "medida": "40 cm",
+     "precio": 36000,
+     "disponible": true
+    },
+    {
+     "medida": "50 cm",
+     "precio": 43000,
+     "disponible": true
+    },
+    {
+     "medida": "60 cm",
+     "precio": 52000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canasto ovalado de mimbre entero",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/canasto-ovalado-de-mimbre-entero-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "50 cm",
+     "precio": 69000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Cuchita de mimbre tejida",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Mediana",
+     "precio": 54000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Estanterías de caña",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Simple",
+     "precio": 149000,
+     "disponible": true
+    },
+    {
+     "medida": "Con arco",
+     "precio": 185000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Leñero de mimbre blanco",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/lenero-de-mimbre-blanco-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chico 45 cm diám. × 30 cm",
+     "precio": 49000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Leñeros de mimbre entero",
+   "linea": "mimbreria",
+   "descripcion": "Cónicos o rectos.",
+   "disponible": true,
+   "fotos": [
+    "/fotos/leneros-de-mimbre-entero-1.jpg",
+    "/fotos/leneros-de-mimbre-entero-2.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chico 45 cm diám. × 30 cm",
+     "precio": 69000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediano 50 cm diám. × 35 cm",
+     "precio": 75000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande 55 cm diám. × 40 cm",
+     "precio": 82000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Maceteros de mimbre blanco",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/maceteros-de-mimbre-blanco-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chico 18 cm diám. × 13 cm",
+     "precio": 12000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediano 22 cm diám. × 19 cm",
+     "precio": 16000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande 26 cm diám. × 21 cm",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "Súper 30 cm diám. × 22 cm",
+     "precio": 22000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Moisés",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/moises-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Simple",
+     "precio": 79000,
+     "disponible": true
+    },
+    {
+     "medida": "Con capota",
+     "precio": 89000,
+     "disponible": true
+    },
+    {
+     "medida": "Pie de moisés",
+     "precio": 55000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Organizadores de junco",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/organizadores-de-junco-1.jpg",
+    "/fotos/organizadores-de-junco-2.jpg",
+    "/fotos/organizadores-de-junco-3.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Grande",
+     "precio": 79000,
+     "disponible": true
+    },
+    {
+     "medida": "Chico",
+     "precio": 49000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Pantallas de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "Campanas tejidas o caladas.",
+   "disponible": true,
+   "fotos": [
+    "/fotos/pantallas-de-mimbre-1.jpg",
+    "/fotos/pantallas-de-mimbre-2.jpg",
+    "/fotos/pantallas-de-mimbre-3.jpg",
+    "/fotos/pantallas-de-mimbre-4.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "30 × 30 cm",
+     "precio": 40000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 30 cm",
+     "precio": 45000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 40 cm",
+     "precio": 49000,
+     "disponible": true
+    },
+    {
+     "medida": "50 × 40 cm",
+     "precio": 69000,
+     "disponible": true
+    },
+    {
+     "medida": "60 × 60 cm",
+     "precio": 89000,
+     "disponible": true
+    },
+    {
+     "medida": "Claritas con vuelo",
+     "precio": 39000,
+     "disponible": true
+    },
+    {
+     "medida": "Pantallita mini",
+     "precio": 22000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Luminaria con estructura de metal",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 260000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Papeleros de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/papeleros-de-mimbre-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chico",
+     "precio": 27000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediano",
+     "precio": 30000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 33000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Sillas de madera y junco",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/sillas-de-madera-y-junco-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Gogó / recta",
+     "precio": 45000,
+     "disponible": true
+    },
+    {
+     "medida": "Matera",
+     "precio": 39000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón gogó",
+     "precio": 95000,
+     "disponible": true
+    },
+    {
+     "medida": "Banqueta",
+     "precio": 39000,
+     "disponible": true
+    },
+    {
+     "medida": "Banqueta alta",
+     "precio": 45000,
+     "disponible": true
+    },
+    {
+     "medida": "Banqueta alta con respaldo",
+     "precio": 49000,
+     "disponible": true
+    },
+    {
+     "medida": "Silla alta para niño",
+     "precio": 45000,
+     "disponible": true
+    },
+    {
+     "medida": "Silla para niño",
+     "precio": 25000,
+     "disponible": true
+    },
+    {
+     "medida": "Silla para niño con brazos",
+     "precio": 29000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón doble para niño",
+     "precio": 45000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Sillones de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/sillones-de-mimbre-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Butaca",
+     "precio": 220000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón americano",
+     "precio": 200000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón Luis XV",
+     "precio": 250000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón trenza",
+     "precio": 220000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón espiga",
+     "precio": 240000,
+     "disponible": true
+    },
+    {
+     "medida": "Puf",
+     "precio": 89000,
+     "disponible": true
+    },
+    {
+     "medida": "Colgante",
+     "precio": 250000,
+     "disponible": true
+    },
+    {
+     "medida": "Silla Mar del Plata",
+     "precio": 195000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Sillas de palo de mimbre",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/sillas-de-palo-de-mimbre-1.jpg",
+    "/fotos/sillas-de-palo-de-mimbre-2.jpg",
+    "/fotos/sillas-de-palo-de-mimbre-3.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Silla",
+     "precio": 98000,
+     "disponible": true
+    },
+    {
+     "medida": "Banqueta alta",
+     "precio": 98000,
+     "disponible": true
+    },
+    {
+     "medida": "Sillón para niño",
+     "precio": 45000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Sillones de mimbre para niños",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Butaca, americano o espiga",
+     "precio": 130000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Respaldo de cama flor",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "1,60 m",
+     "precio": 250000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Tipas de mimbre entero",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "90 cm",
+     "precio": null,
+     "disponible": true
+    },
+    {
+     "medida": "1 m",
+     "precio": null,
+     "disponible": true
+    },
+    {
+     "medida": "1,10 m",
+     "precio": null,
+     "disponible": true
+    },
+    {
+     "medida": "1,20 m",
+     "precio": null,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Verduleros de mimbre blanco",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/verduleros-de-mimbre-blanco-1.jpg",
+    "/fotos/verduleros-de-mimbre-blanco-2.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "40 cm",
+     "precio": 35000,
+     "disponible": true
+    },
+    {
+     "medida": "50 cm",
+     "precio": 43000,
+     "disponible": true
+    },
+    {
+     "medida": "60 cm",
+     "precio": 52000,
+     "disponible": true
+    },
+    {
+     "medida": "70 cm",
+     "precio": 61000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Verduleros de mimbre entero",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/verduleros-de-mimbre-entero-1.jpg",
+    "/fotos/verduleros-de-mimbre-entero-2.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "40 cm",
+     "precio": 39000,
+     "disponible": true
+    },
+    {
+     "medida": "50 cm",
+     "precio": 49000,
+     "disponible": true
+    },
+    {
+     "medida": "60 cm",
+     "precio": 59000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Salameros de mimbre entero",
+   "linea": "mimbreria",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "60 cm",
+     "precio": 69000,
+     "disponible": true
+    },
+    {
+     "medida": "70 cm",
+     "precio": 75000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Porta cubiertos",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "11 × 15 cm",
+     "precio": 8500,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Porta macetas",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "20 × 20 cm",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "25 × 25 cm",
+     "precio": 24000,
+     "disponible": true
+    },
+    {
+     "medida": "30 × 30 cm",
+     "precio": 30000,
+     "disponible": true
+    },
+    {
+     "medida": "35 × 35 cm",
+     "precio": 36000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 40 cm",
+     "precio": 42000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bandejas de palma",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/bandejas-de-palma-1.jpg",
+    "/fotos/bandejas-de-palma-2.jpg",
+    "/fotos/bandejas-de-palma-3.jpg",
+    "/fotos/bandejas-de-palma-4.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "25 cm",
+     "precio": null,
+     "disponible": true
+    },
+    {
+     "medida": "30 cm",
+     "precio": 15000,
+     "disponible": true
+    },
+    {
+     "medida": "33 cm",
+     "precio": 16000,
+     "disponible": true
+    },
+    {
+     "medida": "36 cm",
+     "precio": 17000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Platos de sitio",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/platos-de-sitio-1.jpg",
+    "/fotos/platos-de-sitio-2.jpg",
+    "/fotos/platos-de-sitio-3.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "30 cm",
+     "precio": 11000,
+     "disponible": true
+    },
+    {
+     "medida": "33 cm",
+     "precio": 13000,
+     "disponible": true
+    },
+    {
+     "medida": "36 cm",
+     "precio": 16000,
+     "disponible": true
+    },
+    {
+     "medida": "40 cm",
+     "precio": 19000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Sol de palma",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 15000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canasto de ropa de palma",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 69000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Leñero de palma",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 35000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Costureros de palma",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Chico",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "Color",
+     "precio": 29000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Maceteros de palma cerrada",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "20 × 20 cm",
+     "precio": 28000,
+     "disponible": true
+    },
+    {
+     "medida": "30 × 20 cm",
+     "precio": 32000,
+     "disponible": true
+    },
+    {
+     "medida": "Maceterito color",
+     "precio": 26000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bolso de palma cerrada",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/bolso-de-palma-cerrada-1.jpg",
+    "/fotos/bolso-de-palma-cerrada-2.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 55000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Bandeja redonda de palma cerrada",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 28000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Panera redonda de palma cerrada",
+   "linea": "palma",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 12000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canastos rectangulares de 7 cm de alto",
+   "linea": "panaderia",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/canastos-rectangulares-de-7-cm-de-alto-1.jpg",
+    "/fotos/canastos-rectangulares-de-7-cm-de-alto-2.jpg",
+    "/fotos/canastos-rectangulares-de-7-cm-de-alto-3.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "20 × 30 cm",
+     "precio": 15000,
+     "disponible": true
+    },
+    {
+     "medida": "25 × 35 cm",
+     "precio": 17000,
+     "disponible": true
+    },
+    {
+     "medida": "30 × 40 cm",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "35 × 45 cm",
+     "precio": 26000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 50 cm",
+     "precio": 33000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Canastos rectangulares de 13 cm de alto",
+   "linea": "panaderia",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/canastos-rectangulares-de-13-cm-de-alto-1.jpg",
+    "/fotos/canastos-rectangulares-de-13-cm-de-alto-2.jpg",
+    "/fotos/canastos-rectangulares-de-13-cm-de-alto-3.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "20 × 30 cm",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "25 × 35 cm",
+     "precio": 26000,
+     "disponible": true
+    },
+    {
+     "medida": "30 × 40 cm",
+     "precio": 28000,
+     "disponible": true
+    },
+    {
+     "medida": "35 × 45 cm",
+     "precio": 35000,
+     "disponible": true
+    },
+    {
+     "medida": "40 × 50 cm",
+     "precio": 42000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Floristas sin vuelo",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/floristas-sin-vuelo-1.jpg",
+    "/fotos/floristas-sin-vuelo-2.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chica",
+     "precio": 12000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediana",
+     "precio": 13000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 14000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Floristas con vuelo",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/floristas-con-vuelo-1.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chica",
+     "precio": 18000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediana",
+     "precio": 20000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 22000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Paneras redondas u ovaladas",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/paneras-redondas-u-ovaladas-1.jpg",
+    "/fotos/paneras-redondas-u-ovaladas-2.jpg",
+    "/fotos/paneras-redondas-u-ovaladas-3.jpg",
+    "/fotos/paneras-redondas-u-ovaladas-4.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chica",
+     "precio": 7500,
+     "disponible": true
+    },
+    {
+     "medida": "Mediana",
+     "precio": 8500,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 9500,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Anilleras",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Chica",
+     "precio": 7500,
+     "disponible": true
+    },
+    {
+     "medida": "Mediana",
+     "precio": 8500,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 9500,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Pañaleras",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Chica",
+     "precio": 17000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 19000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Lapiceros",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Chico",
+     "precio": 4500,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 5500,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Frutera",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Unidad",
+     "precio": 22000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Fuentes ovaladas",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "Chica",
+     "precio": 16000,
+     "disponible": true
+    },
+    {
+     "medida": "Mediana",
+     "precio": 19000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 22000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Maceteros",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "17 × 13 cm",
+     "precio": 18000,
+     "disponible": true
+    },
+    {
+     "medida": "21 × 17 cm",
+     "precio": 22000,
+     "disponible": true
+    },
+    {
+     "medida": "26 × 19 cm",
+     "precio": 26000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Costureros",
+   "linea": "pequena",
+   "descripcion": "",
+   "disponible": true,
+   "fotos": [
+    "/fotos/costureros-1.jpg",
+    "/fotos/costureros-2.jpg"
+   ],
+   "medidas": [
+    {
+     "medida": "Chico",
+     "precio": 22000,
+     "disponible": true
+    },
+    {
+     "medida": "Grande",
+     "precio": 26000,
+     "disponible": true
+    }
+   ]
+  },
+  {
+   "nombre": "Aros de mimbre",
+   "linea": "aros",
+   "descripcion": "Medida: diámetro.",
+   "disponible": true,
+   "fotos": [],
+   "medidas": [
+    {
+     "medida": "5 cm",
+     "precio": 550,
+     "disponible": true
+    },
+    {
+     "medida": "10 cm",
+     "precio": 650,
+     "disponible": true
+    },
+    {
+     "medida": "15 cm",
+     "precio": 800,
+     "disponible": true
+    },
+    {
+     "medida": "20 cm",
+     "precio": 900,
+     "disponible": true
+    },
+    {
+     "medida": "25 cm",
+     "precio": 1000,
+     "disponible": true
+    },
+    {
+     "medida": "30 cm",
+     "precio": 1100,
+     "disponible": true
+    },
+    {
+     "medida": "35 cm",
+     "precio": 1450,
+     "disponible": true
+    },
+    {
+     "medida": "40 cm",
+     "precio": 2000,
+     "disponible": true
+    },
+    {
+     "medida": "45 cm",
+     "precio": 2500,
+     "disponible": true
+    },
+    {
+     "medida": "50 cm",
+     "precio": 3000,
+     "disponible": true
+    },
+    {
+     "medida": "60 cm",
+     "precio": 4200,
+     "disponible": true
+    },
+    {
+     "medida": "70 cm",
+     "precio": 6000,
+     "disponible": true
+    },
+    {
+     "medida": "80 cm",
+     "precio": 8300,
+     "disponible": true
+    },
+    {
+     "medida": "90 cm",
+     "precio": 11000,
+     "disponible": true
+    },
+    {
+     "medida": "1 m",
+     "precio": 13500,
+     "disponible": true
+    }
+   ]
+  }
+ ]
+}
