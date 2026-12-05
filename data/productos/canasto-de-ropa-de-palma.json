@@ -1,0 +1,15 @@
+{
+  "nombre": "Canasto de ropa de palma",
+  "linea": "palma",
+  "orden": 330,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 51750,
+      "disponible": true
+    }
+  ]
+}

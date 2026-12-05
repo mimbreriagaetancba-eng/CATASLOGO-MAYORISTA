@@ -1,0 +1,15 @@
+{
+  "nombre": "Luminaria con estructura de metal",
+  "linea": "mimbreria",
+  "orden": 180,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 195000,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "nombre": "Respaldo de cama flor",
+  "linea": "mimbreria",
+  "orden": 240,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "1,60 m",
+      "precio": 187500,
+      "disponible": true
+    }
+  ]
+}

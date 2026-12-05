@@ -1,0 +1,52 @@
+{
+  "nombre": "Sillones de mimbre",
+  "linea": "mimbreria",
+  "orden": 210,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/sillones-de-mimbre-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Butaca",
+      "precio": 165000,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón americano",
+      "precio": 150000,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón Luis XV",
+      "precio": 187500,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón trenza",
+      "precio": 165000,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón espiga",
+      "precio": 180000,
+      "disponible": true
+    },
+    {
+      "medida": "Puf",
+      "precio": 66750,
+      "disponible": true
+    },
+    {
+      "medida": "Colgante",
+      "precio": 187500,
+      "disponible": true
+    },
+    {
+      "medida": "Silla Mar del Plata",
+      "precio": 146250,
+      "disponible": true
+    }
+  ]
+}

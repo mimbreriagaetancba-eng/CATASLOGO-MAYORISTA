@@ -1,0 +1,17 @@
+{
+  "nombre": "Canasto ovalado de mimbre entero",
+  "linea": "mimbreria",
+  "orden": 90,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/canasto-ovalado-de-mimbre-entero-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "50 cm",
+      "precio": 51750,
+      "disponible": true
+    }
+  ]
+}

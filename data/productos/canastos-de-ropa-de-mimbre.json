@@ -1,0 +1,46 @@
+{
+  "nombre": "Canastos de ropa de mimbre",
+  "linea": "mimbreria",
+  "orden": 60,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/canastos-de-ropa-de-mimbre-1.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-2.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-3.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-4.jpg",
+    "/fotos/canastos-de-ropa-de-mimbre-5.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Redondo 30 × 55 cm",
+      "precio": 51750,
+      "disponible": true
+    },
+    {
+      "medida": "Redondo 40 × 65 cm",
+      "precio": 59250,
+      "disponible": true
+    },
+    {
+      "medida": "Rectangular 35 × 35 × 55 cm",
+      "precio": 66750,
+      "disponible": true
+    },
+    {
+      "medida": "Rectangular 45 × 25 × 55 cm",
+      "precio": 66750,
+      "disponible": true
+    },
+    {
+      "medida": "Rectangular 40 × 40 × 65 cm",
+      "precio": 71250,
+      "disponible": true
+    },
+    {
+      "medida": "Esquinero",
+      "precio": 66750,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "nombre": "Papeleros de mimbre",
+  "linea": "mimbreria",
+  "orden": 190,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/papeleros-de-mimbre-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chico",
+      "precio": 20250,
+      "disponible": true
+    },
+    {
+      "medida": "Mediano",
+      "precio": 22500,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 24750,
+      "disponible": true
+    }
+  ]
+}

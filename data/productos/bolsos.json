@@ -1,0 +1,41 @@
+{
+  "nombre": "Bolsos",
+  "linea": "mimbreria",
+  "orden": 30,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/bolsos-1.jpg",
+    "/fotos/bolsos-2.jpg",
+    "/fotos/bolsos-3.jpg",
+    "/fotos/bolsos-4.jpg",
+    "/fotos/bolsos-5.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Palma",
+      "precio": 21750,
+      "disponible": true
+    },
+    {
+      "medida": "Palma con tapa",
+      "precio": 44250,
+      "disponible": true
+    },
+    {
+      "medida": "Bolso de mimbre",
+      "precio": 31500,
+      "disponible": true
+    },
+    {
+      "medida": "Pícnic sin tapa",
+      "precio": 59250,
+      "disponible": true
+    },
+    {
+      "medida": "Pícnic con tapa",
+      "precio": 63750,
+      "disponible": true
+    }
+  ]
+}

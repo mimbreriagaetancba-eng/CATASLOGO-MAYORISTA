@@ -1,0 +1,39 @@
+{
+  "nombre": "Canastos rectangulares de 7 cm de alto",
+  "linea": "panaderia",
+  "orden": 400,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/canastos-rectangulares-de-7-cm-de-alto-1.jpg",
+    "/fotos/canastos-rectangulares-de-7-cm-de-alto-2.jpg",
+    "/fotos/canastos-rectangulares-de-7-cm-de-alto-3.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "20 × 30 cm",
+      "precio": 11250,
+      "disponible": true
+    },
+    {
+      "medida": "25 × 35 cm",
+      "precio": 12750,
+      "disponible": true
+    },
+    {
+      "medida": "30 × 40 cm",
+      "precio": 14250,
+      "disponible": true
+    },
+    {
+      "medida": "35 × 45 cm",
+      "precio": 19500,
+      "disponible": true
+    },
+    {
+      "medida": "40 × 50 cm",
+      "precio": 24750,
+      "disponible": true
+    }
+  ]
+}

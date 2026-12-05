@@ -1,0 +1,25 @@
+{
+  "nombre": "Maceteros",
+  "linea": "pequena",
+  "orden": 500,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "17 × 13 cm",
+      "precio": 13500,
+      "disponible": true
+    },
+    {
+      "medida": "21 × 17 cm",
+      "precio": 16500,
+      "disponible": true
+    },
+    {
+      "medida": "26 × 19 cm",
+      "precio": 19500,
+      "disponible": true
+    }
+  ]
+}

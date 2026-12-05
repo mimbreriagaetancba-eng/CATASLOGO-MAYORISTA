@@ -1,0 +1,30 @@
+{
+  "nombre": "Paneras redondas u ovaladas",
+  "linea": "pequena",
+  "orden": 440,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/paneras-redondas-u-ovaladas-1.jpg",
+    "/fotos/paneras-redondas-u-ovaladas-2.jpg",
+    "/fotos/paneras-redondas-u-ovaladas-3.jpg",
+    "/fotos/paneras-redondas-u-ovaladas-4.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chica",
+      "precio": 5625,
+      "disponible": true
+    },
+    {
+      "medida": "Mediana",
+      "precio": 6375,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 7125,
+      "disponible": true
+    }
+  ]
+}

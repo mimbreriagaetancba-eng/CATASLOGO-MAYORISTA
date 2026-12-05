@@ -1,0 +1,32 @@
+{
+  "nombre": "Canastos ovalados",
+  "linea": "mimbreria",
+  "orden": 80,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/canastos-ovalados-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "35 cm",
+      "precio": 21750,
+      "disponible": true
+    },
+    {
+      "medida": "40 cm",
+      "precio": 27000,
+      "disponible": true
+    },
+    {
+      "medida": "50 cm",
+      "precio": 32250,
+      "disponible": true
+    },
+    {
+      "medida": "60 cm",
+      "precio": 39000,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "nombre": "Panera redonda de palma cerrada",
+  "linea": "palma",
+  "orden": 390,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 9000,
+      "disponible": true
+    }
+  ]
+}

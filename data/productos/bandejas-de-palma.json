@@ -1,0 +1,35 @@
+{
+  "nombre": "Bandejas de palma",
+  "linea": "palma",
+  "orden": 300,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/bandejas-de-palma-1.jpg",
+    "/fotos/bandejas-de-palma-2.jpg",
+    "/fotos/bandejas-de-palma-3.jpg",
+    "/fotos/bandejas-de-palma-4.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "25 cm",
+      "precio": null,
+      "disponible": true
+    },
+    {
+      "medida": "30 cm",
+      "precio": 11250,
+      "disponible": true
+    },
+    {
+      "medida": "33 cm",
+      "precio": 12000,
+      "disponible": true
+    },
+    {
+      "medida": "36 cm",
+      "precio": 12750,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "nombre": "Cuchita de mimbre tejida",
+  "linea": "mimbreria",
+  "orden": 100,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Mediana",
+      "precio": 40500,
+      "disponible": true
+    }
+  ]
+}

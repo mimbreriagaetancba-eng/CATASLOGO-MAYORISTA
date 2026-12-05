@@ -1,0 +1,23 @@
+{
+  "nombre": "Costureros",
+  "linea": "pequena",
+  "orden": 510,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/costureros-1.jpg",
+    "/fotos/costureros-2.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chico",
+      "precio": 16500,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 19500,
+      "disponible": true
+    }
+  ]
+}

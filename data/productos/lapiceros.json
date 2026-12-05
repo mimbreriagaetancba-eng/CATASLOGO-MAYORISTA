@@ -1,0 +1,20 @@
+{
+  "nombre": "Lapiceros",
+  "linea": "pequena",
+  "orden": 470,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Chico",
+      "precio": 3375,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 4125,
+      "disponible": true
+    }
+  ]
+}

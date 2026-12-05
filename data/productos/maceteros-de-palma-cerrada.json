@@ -1,0 +1,25 @@
+{
+  "nombre": "Maceteros de palma cerrada",
+  "linea": "palma",
+  "orden": 360,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "20 × 20 cm",
+      "precio": 21000,
+      "disponible": true
+    },
+    {
+      "medida": "30 × 20 cm",
+      "precio": 24000,
+      "disponible": true
+    },
+    {
+      "medida": "Maceterito color",
+      "precio": 19500,
+      "disponible": true
+    }
+  ]
+}

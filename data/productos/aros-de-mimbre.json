@@ -1,0 +1,85 @@
+{
+  "nombre": "Aros de mimbre",
+  "linea": "aros",
+  "orden": 520,
+  "descripcion": "Medida: diámetro.",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "5 cm",
+      "precio": 413,
+      "disponible": true
+    },
+    {
+      "medida": "10 cm",
+      "precio": 488,
+      "disponible": true
+    },
+    {
+      "medida": "15 cm",
+      "precio": 600,
+      "disponible": true
+    },
+    {
+      "medida": "20 cm",
+      "precio": 675,
+      "disponible": true
+    },
+    {
+      "medida": "25 cm",
+      "precio": 750,
+      "disponible": true
+    },
+    {
+      "medida": "30 cm",
+      "precio": 825,
+      "disponible": true
+    },
+    {
+      "medida": "35 cm",
+      "precio": 1088,
+      "disponible": true
+    },
+    {
+      "medida": "40 cm",
+      "precio": 1500,
+      "disponible": true
+    },
+    {
+      "medida": "45 cm",
+      "precio": 1875,
+      "disponible": true
+    },
+    {
+      "medida": "50 cm",
+      "precio": 2250,
+      "disponible": true
+    },
+    {
+      "medida": "60 cm",
+      "precio": 3150,
+      "disponible": true
+    },
+    {
+      "medida": "70 cm",
+      "precio": 4500,
+      "disponible": true
+    },
+    {
+      "medida": "80 cm",
+      "precio": 6225,
+      "disponible": true
+    },
+    {
+      "medida": "90 cm",
+      "precio": 8250,
+      "disponible": true
+    },
+    {
+      "medida": "1 m",
+      "precio": 10125,
+      "disponible": true
+    }
+  ]
+}

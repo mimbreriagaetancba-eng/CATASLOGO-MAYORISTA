@@ -1,0 +1,29 @@
+{
+  "nombre": "Sillas de palo de mimbre",
+  "linea": "mimbreria",
+  "orden": 220,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/sillas-de-palo-de-mimbre-1.jpg",
+    "/fotos/sillas-de-palo-de-mimbre-2.jpg",
+    "/fotos/sillas-de-palo-de-mimbre-3.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Silla",
+      "precio": 73500,
+      "disponible": true
+    },
+    {
+      "medida": "Banqueta alta",
+      "precio": 73500,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón para niño",
+      "precio": 33750,
+      "disponible": true
+    }
+  ]
+}

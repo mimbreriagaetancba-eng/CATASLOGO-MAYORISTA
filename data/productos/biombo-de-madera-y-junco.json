@@ -1,0 +1,15 @@
+{
+  "nombre": "Biombo de madera y junco",
+  "linea": "mimbreria",
+  "orden": 40,
+  "descripcion": "Precio por hoja.",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Hoja de 0,50 × 1,80 m",
+      "precio": 36750,
+      "disponible": true
+    }
+  ]
+}

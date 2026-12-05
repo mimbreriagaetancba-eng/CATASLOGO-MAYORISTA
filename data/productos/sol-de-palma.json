@@ -1,0 +1,15 @@
+{
+  "nombre": "Sol de palma",
+  "linea": "palma",
+  "orden": 320,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 11250,
+      "disponible": true
+    }
+  ]
+}

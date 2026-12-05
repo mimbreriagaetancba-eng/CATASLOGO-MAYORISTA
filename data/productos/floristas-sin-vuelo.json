@@ -1,0 +1,28 @@
+{
+  "nombre": "Floristas sin vuelo",
+  "linea": "pequena",
+  "orden": 420,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/floristas-sin-vuelo-1.jpg",
+    "/fotos/floristas-sin-vuelo-2.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chica",
+      "precio": 9000,
+      "disponible": true
+    },
+    {
+      "medida": "Mediana",
+      "precio": 9750,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 10500,
+      "disponible": true
+    }
+  ]
+}

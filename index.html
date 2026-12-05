@@ -173,7 +173,7 @@ const KEY = 'gaetan-pedido';
 let A = null, P = [], filtro = 'todos', q = '', cart = {};
 const sel = {};
 try { cart = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { cart = {}; }
-const precio = m => (m.precio == null || m.precio === '' || isNaN(m.precio)) ? null : Math.round(Number(m.precio) * (100 - Number(A.descuento)) / 100);
+const precio = m => (m.precio == null || m.precio === '' || isNaN(m.precio)) ? null : Math.round(Number(m.precio));
 const clave = (p, m) => p.nombre + ' | ' + m.medida;
 const okFoto = u => typeof u === 'string' && /^(\/|https:\/\/|fotos\/|img\/)/.test(u) && !/^\/\//.test(u);
 function findK(k) { for (const p of P) for (const m of p.medidas || []) if (clave(p, m) === k) return { p, m }; return null; }
@@ -298,9 +298,9 @@ document.addEventListener('change', e => { if (e.target.dataset.q) setQty(e.targ
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { abrir(false); $('lb').classList.remove('on'); } });
 
 const traer = u => fetch(u, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
-Promise.all([traer('data/ajustes.json'), traer('data/productos.json')]).then(([a, p]) => {
+Promise.all([traer('data/ajustes.json'), traer('data/catalogo.json')]).then(([a, p]) => {
   A = a; P = (p.productos || []).filter(x => x && x.nombre);
-  A.descuento = Number(A.descuento) || 0; A.sena = Number(A.sena) || 0;
+  A.sena = Number(A.sena) || 0;
   header(); render();
 }).catch(() => { $('lista').innerHTML = '<p class="vacio">No pudimos cargar el catálogo. Recargá la página o escribinos por WhatsApp.</p>'; });
 }

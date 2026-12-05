@@ -1,0 +1,20 @@
+{
+  "nombre": "Costureros de palma",
+  "linea": "palma",
+  "orden": 350,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Chico",
+      "precio": 14250,
+      "disponible": true
+    },
+    {
+      "medida": "Color",
+      "precio": 21750,
+      "disponible": true
+    }
+  ]
+}

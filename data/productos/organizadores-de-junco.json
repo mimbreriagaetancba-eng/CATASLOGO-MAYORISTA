@@ -1,0 +1,24 @@
+{
+  "nombre": "Organizadores de junco",
+  "linea": "mimbreria",
+  "orden": 160,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/organizadores-de-junco-1.jpg",
+    "/fotos/organizadores-de-junco-2.jpg",
+    "/fotos/organizadores-de-junco-3.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Grande",
+      "precio": 59250,
+      "disponible": true
+    },
+    {
+      "medida": "Chico",
+      "precio": 36750,
+      "disponible": true
+    }
+  ]
+}

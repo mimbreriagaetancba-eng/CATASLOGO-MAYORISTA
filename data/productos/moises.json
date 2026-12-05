@@ -1,0 +1,27 @@
+{
+  "nombre": "Moisés",
+  "linea": "mimbreria",
+  "orden": 150,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/moises-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Simple",
+      "precio": 59250,
+      "disponible": true
+    },
+    {
+      "medida": "Con capota",
+      "precio": 66750,
+      "disponible": true
+    },
+    {
+      "medida": "Pie de moisés",
+      "precio": 41250,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "nombre": "Porta macetas",
+  "linea": "palma",
+  "orden": 290,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "20 × 20 cm",
+      "precio": 14250,
+      "disponible": true
+    },
+    {
+      "medida": "25 × 25 cm",
+      "precio": 18000,
+      "disponible": true
+    },
+    {
+      "medida": "30 × 30 cm",
+      "precio": 22500,
+      "disponible": true
+    },
+    {
+      "medida": "35 × 35 cm",
+      "precio": 27000,
+      "disponible": true
+    },
+    {
+      "medida": "40 × 40 cm",
+      "precio": 31500,
+      "disponible": true
+    }
+  ]
+}

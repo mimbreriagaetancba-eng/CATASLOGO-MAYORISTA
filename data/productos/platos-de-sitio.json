@@ -1,0 +1,34 @@
+{
+  "nombre": "Platos de sitio",
+  "linea": "palma",
+  "orden": 310,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/platos-de-sitio-1.jpg",
+    "/fotos/platos-de-sitio-2.jpg",
+    "/fotos/platos-de-sitio-3.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "30 cm",
+      "precio": 8250,
+      "disponible": true
+    },
+    {
+      "medida": "33 cm",
+      "precio": 9750,
+      "disponible": true
+    },
+    {
+      "medida": "36 cm",
+      "precio": 12000,
+      "disponible": true
+    },
+    {
+      "medida": "40 cm",
+      "precio": 14250,
+      "disponible": true
+    }
+  ]
+}

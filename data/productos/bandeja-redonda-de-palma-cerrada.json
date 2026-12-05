@@ -1,0 +1,15 @@
+{
+  "nombre": "Bandeja redonda de palma cerrada",
+  "linea": "palma",
+  "orden": 380,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 21000,
+      "disponible": true
+    }
+  ]
+}

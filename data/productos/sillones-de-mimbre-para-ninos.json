@@ -1,0 +1,15 @@
+{
+  "nombre": "Sillones de mimbre para niños",
+  "linea": "mimbreria",
+  "orden": 230,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Butaca, americano o espiga",
+      "precio": 97500,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "nombre": "Anilleras",
+  "linea": "pequena",
+  "orden": 450,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Chica",
+      "precio": 5625,
+      "disponible": true
+    },
+    {
+      "medida": "Mediana",
+      "precio": 6375,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 7125,
+      "disponible": true
+    }
+  ]
+}

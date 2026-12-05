@@ -1,0 +1,28 @@
+{
+  "nombre": "Leñeros de mimbre entero",
+  "linea": "mimbreria",
+  "orden": 130,
+  "descripcion": "Cónicos o rectos.",
+  "disponible": true,
+  "fotos": [
+    "/fotos/leneros-de-mimbre-entero-1.jpg",
+    "/fotos/leneros-de-mimbre-entero-2.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chico 45 cm diám. × 30 cm",
+      "precio": 51750,
+      "disponible": true
+    },
+    {
+      "medida": "Mediano 50 cm diám. × 35 cm",
+      "precio": 56250,
+      "disponible": true
+    },
+    {
+      "medida": "Grande 55 cm diám. × 40 cm",
+      "precio": 61500,
+      "disponible": true
+    }
+  ]
+}

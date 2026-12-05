@@ -1,0 +1,50 @@
+{
+  "nombre": "Cajoneras",
+  "linea": "mimbreria",
+  "orden": 50,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/cajoneras-1.jpg",
+    "/fotos/cajoneras-2.jpg",
+    "/fotos/cajoneras-3.jpg",
+    "/fotos/cajoneras-4.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "2 cajones",
+      "precio": 74250,
+      "disponible": true
+    },
+    {
+      "medida": "3 cajones",
+      "precio": 90000,
+      "disponible": true
+    },
+    {
+      "medida": "4 cajones",
+      "precio": 112500,
+      "disponible": true
+    },
+    {
+      "medida": "6 cajones",
+      "precio": 146250,
+      "disponible": true
+    },
+    {
+      "medida": "Cajón de mimbre suelto",
+      "precio": 29250,
+      "disponible": true
+    },
+    {
+      "medida": "Cajón de junco",
+      "precio": 26250,
+      "disponible": true
+    },
+    {
+      "medida": "Cajón de junco con tapa",
+      "precio": 29250,
+      "disponible": true
+    }
+  ]
+}

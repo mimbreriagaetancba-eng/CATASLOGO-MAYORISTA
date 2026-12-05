@@ -1,0 +1,25 @@
+{
+  "nombre": "Fuentes ovaladas",
+  "linea": "pequena",
+  "orden": 490,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Chica",
+      "precio": 12000,
+      "disponible": true
+    },
+    {
+      "medida": "Mediana",
+      "precio": 14250,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 16500,
+      "disponible": true
+    }
+  ]
+}

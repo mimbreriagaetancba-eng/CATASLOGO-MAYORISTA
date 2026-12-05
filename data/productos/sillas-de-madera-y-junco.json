@@ -1,0 +1,62 @@
+{
+  "nombre": "Sillas de madera y junco",
+  "linea": "mimbreria",
+  "orden": 200,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/sillas-de-madera-y-junco-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Gogó / recta",
+      "precio": 33750,
+      "disponible": true
+    },
+    {
+      "medida": "Matera",
+      "precio": 29250,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón gogó",
+      "precio": 71250,
+      "disponible": true
+    },
+    {
+      "medida": "Banqueta",
+      "precio": 29250,
+      "disponible": true
+    },
+    {
+      "medida": "Banqueta alta",
+      "precio": 33750,
+      "disponible": true
+    },
+    {
+      "medida": "Banqueta alta con respaldo",
+      "precio": 36750,
+      "disponible": true
+    },
+    {
+      "medida": "Silla alta para niño",
+      "precio": 33750,
+      "disponible": true
+    },
+    {
+      "medida": "Silla para niño",
+      "precio": 18750,
+      "disponible": true
+    },
+    {
+      "medida": "Silla para niño con brazos",
+      "precio": 21750,
+      "disponible": true
+    },
+    {
+      "medida": "Sillón doble para niño",
+      "precio": 33750,
+      "disponible": true
+    }
+  ]
+}

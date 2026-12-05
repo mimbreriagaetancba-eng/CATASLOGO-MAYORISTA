@@ -1,0 +1,15 @@
+{
+  "nombre": "Frutera",
+  "linea": "pequena",
+  "orden": 480,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 16500,
+      "disponible": true
+    }
+  ]
+}

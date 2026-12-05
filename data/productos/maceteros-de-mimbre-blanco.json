@@ -1,0 +1,32 @@
+{
+  "nombre": "Maceteros de mimbre blanco",
+  "linea": "mimbreria",
+  "orden": 140,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/maceteros-de-mimbre-blanco-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chico 18 cm diám. × 13 cm",
+      "precio": 9000,
+      "disponible": true
+    },
+    {
+      "medida": "Mediano 22 cm diám. × 19 cm",
+      "precio": 12000,
+      "disponible": true
+    },
+    {
+      "medida": "Grande 26 cm diám. × 21 cm",
+      "precio": 14250,
+      "disponible": true
+    },
+    {
+      "medida": "Súper 30 cm diám. × 22 cm",
+      "precio": 16500,
+      "disponible": true
+    }
+  ]
+}

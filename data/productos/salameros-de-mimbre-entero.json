@@ -1,0 +1,20 @@
+{
+  "nombre": "Salameros de mimbre entero",
+  "linea": "mimbreria",
+  "orden": 270,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "60 cm",
+      "precio": 51750,
+      "disponible": true
+    },
+    {
+      "medida": "70 cm",
+      "precio": 56250,
+      "disponible": true
+    }
+  ]
+}

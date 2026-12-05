@@ -1,0 +1,50 @@
+{
+  "nombre": "Pantallas de mimbre",
+  "linea": "mimbreria",
+  "orden": 170,
+  "descripcion": "Campanas tejidas o caladas.",
+  "disponible": true,
+  "fotos": [
+    "/fotos/pantallas-de-mimbre-1.jpg",
+    "/fotos/pantallas-de-mimbre-2.jpg",
+    "/fotos/pantallas-de-mimbre-3.jpg",
+    "/fotos/pantallas-de-mimbre-4.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "30 × 30 cm",
+      "precio": 30000,
+      "disponible": true
+    },
+    {
+      "medida": "40 × 30 cm",
+      "precio": 33750,
+      "disponible": true
+    },
+    {
+      "medida": "40 × 40 cm",
+      "precio": 36750,
+      "disponible": true
+    },
+    {
+      "medida": "50 × 40 cm",
+      "precio": 51750,
+      "disponible": true
+    },
+    {
+      "medida": "60 × 60 cm",
+      "precio": 66750,
+      "disponible": true
+    },
+    {
+      "medida": "Claritas con vuelo",
+      "precio": 29250,
+      "disponible": true
+    },
+    {
+      "medida": "Pantallita mini",
+      "precio": 16500,
+      "disponible": true
+    }
+  ]
+}

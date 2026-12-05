@@ -1,0 +1,17 @@
+{
+  "nombre": "Leñero de mimbre blanco",
+  "linea": "mimbreria",
+  "orden": 120,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/lenero-de-mimbre-blanco-1.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "Chico 45 cm diám. × 30 cm",
+      "precio": 36750,
+      "disponible": true
+    }
+  ]
+}

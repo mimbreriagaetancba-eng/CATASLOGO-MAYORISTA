@@ -1,79 +1,95 @@
 # Panel de administración del catálogo (Decap CMS).
-# El dueño entra en <link del catálogo>/admin con la cuenta de GitHub de la mimbrería.
-# Cada vez que toca "Publicar", el cambio se guarda en GitHub y la página se actualiza sola en 1 o 2 minutos.
+# El dueño entra en https://gaetancatalogomayorista.netlify.app/admin con la cuenta de GitHub de la mimbrería.
+# Cada producto es una ficha (un archivo en data/productos/). Al tocar "Publicar",
+# el cambio se guarda en GitHub y la página se actualiza sola en 1 o 2 minutos.
 
 backend:
   name: github
   repo: mimbreriagaetancba-eng/CATASLOGO-MAYORISTA
   branch: main
   commit_messages:
-    update: "Catálogo: cambios en {{slug}}"
+    create: "Catálogo: producto nuevo «{{slug}}»"
+    update: "Catálogo: cambios en «{{slug}}»"
+    delete: "Catálogo: producto borrado «{{slug}}»"
     uploadMedia: "Catálogo: foto nueva {{path}}"
     deleteMedia: "Catálogo: foto borrada {{path}}"
 
 publish_mode: simple
 locale: es
-site_url: https://catalogo-gaetan.netlify.app   # se ajusta al publicar
+site_url: https://gaetancatalogomayorista.netlify.app
+display_url: https://gaetancatalogomayorista.netlify.app
 logo_url: /img/logo.png
 media_folder: fotos
 public_folder: /fotos
 
 collections:
-  - name: catalogo
-    label: Catálogo
+  - name: productos
+    label: Productos y precios
+    label_singular: Producto
+    description: "Tocá un producto para cambiar sus precios mayoristas, el stock o las fotos. Usá los botones de arriba para ver una sola línea."
+    folder: data/productos
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: nombre
+    slug: "{{slug}}"
+    summary: "{{nombre}}"
+    sortable_fields: [nombre]
+    view_filters:
+      - { label: Mimbrería, field: linea, pattern: "^mimbreria$" }
+      - { label: Línea Palma, field: linea, pattern: "^palma$" }
+      - { label: Línea Panaderías, field: linea, pattern: "^panaderia$" }
+      - { label: Línea Pequeña, field: linea, pattern: "^pequena$" }
+      - { label: Aros, field: linea, pattern: "^aros$" }
+    editor:
+      preview: false
+    fields:
+      - { name: nombre, label: Nombre del producto, widget: string }
+      - name: medidas
+        label: Medidas y precios mayoristas
+        label_singular: medida
+        widget: list
+        collapsed: false
+        minimize_collapsed: false
+        summary: "{{fields.medida}}: ${{fields.precio}}"
+        hint: "El precio es el MAYORISTA, el mismo que ve el cliente. Escribilo sin puntos ni signo $ (ej.: 14250). Si lo dejás vacío, la página muestra «Consultar»."
+        fields:
+          - { name: medida, label: Medida, widget: string }
+          - { name: precio, label: "Precio mayorista ($)", widget: number, value_type: int, min: 0, required: false }
+          - { name: disponible, label: Hay stock, widget: boolean, default: true }
+      - { name: disponible, label: "Producto con stock (si lo apagás, todo el producto aparece «Sin stock»)", widget: boolean, default: true }
+      - name: linea
+        label: Línea
+        widget: select
+        default: mimbreria
+        options:
+          - { label: Mimbrería, value: mimbreria }
+          - { label: Línea Palma, value: palma }
+          - { label: Línea Panaderías, value: panaderia }
+          - { label: Línea Pequeña, value: pequena }
+          - { label: Aros, value: aros }
+      - name: fotos
+        label: Fotos
+        label_singular: foto
+        widget: list
+        required: false
+        field: { name: foto, label: Foto, widget: image, choose_url: false }
+      - { name: descripcion, label: Descripción (opcional), widget: text, required: false }
+      - { name: orden, label: Orden, widget: hidden, default: 9999 }
+
+  - name: ajustes
+    label: Ajustes generales
+    description: "Seña, WhatsApp de pedidos, dirección y condiciones de compra."
     editor:
       preview: false
     files:
-      - name: productos
-        label: Productos, precios y stock
-        file: data/productos.json
-        format: json
-        fields:
-          - name: productos
-            label: Productos
-            label_singular: producto
-            widget: list
-            collapsed: true
-            summary: "{{fields.nombre}}"
-            add_to_top: false
-            fields:
-              - { name: nombre, label: Nombre del producto, widget: string }
-              - name: linea
-                label: Línea
-                widget: select
-                default: mimbreria
-                options:
-                  - { label: Mimbrería, value: mimbreria }
-                  - { label: Línea Palma, value: palma }
-                  - { label: Línea Panaderías, value: panaderia }
-                  - { label: Línea Pequeña, value: pequena }
-                  - { label: Aros, value: aros }
-              - { name: descripcion, label: Descripción (opcional), widget: text, required: false }
-              - { name: disponible, label: "Producto con stock (apagalo para mostrarlo como «Sin stock»)", widget: boolean, default: true }
-              - name: fotos
-                label: Fotos
-                label_singular: foto
-                widget: list
-                required: false
-                field: { name: foto, label: Foto, widget: image, choose_url: false }
-              - name: medidas
-                label: Medidas y precios
-                label_singular: medida
-                widget: list
-                collapsed: false
-                summary: "{{fields.medida}} · ${{fields.precio}}"
-                fields:
-                  - { name: medida, label: Medida, widget: string }
-                  - { name: precio, label: "Precio de lista minorista (sin puntos; vacío = «Consultar»)", widget: number, value_type: int, min: 0, required: false }
-                  - { name: disponible, label: Con stock, widget: boolean, default: true }
-
       - name: ajustes
-        label: Ajustes generales (descuento, seña, contacto, condiciones)
+        label: Seña, contacto y condiciones
         file: data/ajustes.json
         format: json
         fields:
           - { name: marca, label: Nombre de la marca, widget: string }
-          - { name: descuento, label: "Descuento mayorista sobre la lista (%)", widget: number, value_type: int, min: 0, max: 90 }
           - { name: sena, label: "Seña para confirmar el pedido (%)", widget: number, value_type: int, min: 0, max: 100 }
           - { name: vigencia, label: "Lista vigente (ej.: Diciembre 2026)", widget: string }
           - { name: whatsapp, label: "WhatsApp que recibe los pedidos (549 + característica + número, sin espacios)", widget: string }

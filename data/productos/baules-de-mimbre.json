@@ -1,0 +1,44 @@
+{
+  "nombre": "Baúles de mimbre",
+  "linea": "mimbreria",
+  "orden": 20,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/baules-de-mimbre-1.jpg",
+    "/fotos/baules-de-mimbre-2.jpg",
+    "/fotos/baules-de-mimbre-3.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "50 cm",
+      "precio": 71250,
+      "disponible": true
+    },
+    {
+      "medida": "60 cm",
+      "precio": 82500,
+      "disponible": true
+    },
+    {
+      "medida": "70 cm",
+      "precio": 90000,
+      "disponible": true
+    },
+    {
+      "medida": "80 cm",
+      "precio": 97500,
+      "disponible": true
+    },
+    {
+      "medida": "90 cm",
+      "precio": 105000,
+      "disponible": true
+    },
+    {
+      "medida": "1 m",
+      "precio": 112500,
+      "disponible": true
+    }
+  ]
+}

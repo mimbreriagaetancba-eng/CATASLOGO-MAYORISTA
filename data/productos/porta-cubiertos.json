@@ -1,0 +1,15 @@
+{
+  "nombre": "Porta cubiertos",
+  "linea": "palma",
+  "orden": 280,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "11 × 15 cm",
+      "precio": 6375,
+      "disponible": true
+    }
+  ]
+}

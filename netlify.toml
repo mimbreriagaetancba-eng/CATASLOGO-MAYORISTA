@@ -1,4 +1,5 @@
 [build]
+  command = "node armar-catalogo.js"
   publish = "."
 
 [[headers]]

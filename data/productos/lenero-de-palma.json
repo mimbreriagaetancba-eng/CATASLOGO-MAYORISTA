@@ -1,0 +1,15 @@
+{
+  "nombre": "Leñero de palma",
+  "linea": "palma",
+  "orden": 340,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Unidad",
+      "precio": 26250,
+      "disponible": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "nombre": "Pañaleras",
+  "linea": "pequena",
+  "orden": 460,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Chica",
+      "precio": 12750,
+      "disponible": true
+    },
+    {
+      "medida": "Grande",
+      "precio": 14250,
+      "disponible": true
+    }
+  ]
+}

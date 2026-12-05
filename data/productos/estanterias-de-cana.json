@@ -1,0 +1,20 @@
+{
+  "nombre": "Estanterías de caña",
+  "linea": "mimbreria",
+  "orden": 110,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [],
+  "medidas": [
+    {
+      "medida": "Simple",
+      "precio": 111750,
+      "disponible": true
+    },
+    {
+      "medida": "Con arco",
+      "precio": 138750,
+      "disponible": true
+    }
+  ]
+}

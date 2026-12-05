@@ -1,0 +1,33 @@
+{
+  "nombre": "Verduleros de mimbre blanco",
+  "linea": "mimbreria",
+  "orden": 250,
+  "descripcion": "",
+  "disponible": true,
+  "fotos": [
+    "/fotos/verduleros-de-mimbre-blanco-1.jpg",
+    "/fotos/verduleros-de-mimbre-blanco-2.jpg"
+  ],
+  "medidas": [
+    {
+      "medida": "40 cm",
+      "precio": 26250,
+      "disponible": true
+    },
+    {
+      "medida": "50 cm",
+      "precio": 32250,
+      "disponible": true
+    },
+    {
+      "medida": "60 cm",
+      "precio": 39000,
+      "disponible": true
+    },
+    {
+      "medida": "70 cm",
+      "precio": 45750,
+      "disponible": true
+    }
+  ]
+}
