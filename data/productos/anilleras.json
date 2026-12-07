@@ -18,6 +18,11 @@
       "precio": 9750,
       "disponible": true,
       "foto": "/fotos/bombonera.jpeg"
+    },
+    {
+      "disponible": true,
+      "medida": "Set x 3 chica, media y grande",
+      "precio": 25650
     }
   ],
   "disponible": true,
