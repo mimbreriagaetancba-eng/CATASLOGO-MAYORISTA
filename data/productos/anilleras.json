@@ -1,25 +1,28 @@
 {
   "nombre": "Anilleras",
-  "linea": "pequena",
-  "orden": 450,
-  "descripcion": "",
-  "disponible": true,
-  "fotos": [],
   "medidas": [
     {
-      "medida": "Chica",
-      "precio": 5625,
-      "disponible": true
+      "medida": "Chica 12 diámetro x 6 alto",
+      "precio": 8250,
+      "disponible": true,
+      "foto": "/fotos/bombonera.jpeg"
     },
     {
-      "medida": "Mediana",
-      "precio": 6375,
-      "disponible": true
+      "medida": "Mediana 15 diámetro x 6 alto ",
+      "precio": 9000,
+      "disponible": true,
+      "foto": "/fotos/bombonera.jpeg"
     },
     {
-      "medida": "Grande",
-      "precio": 7125,
-      "disponible": true
+      "medida": "Grande 18 diámetro x 6 alto ",
+      "precio": 9750,
+      "disponible": true,
+      "foto": "/fotos/bombonera.jpeg"
     }
-  ]
+  ],
+  "disponible": true,
+  "linea": "pequena",
+  "fotos": [],
+  "descripcion": "Canasta de mimbre con manija",
+  "orden": 450
 }
