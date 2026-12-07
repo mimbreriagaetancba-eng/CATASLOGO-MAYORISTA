@@ -1,85 +1,87 @@
 {
   "nombre": "Aros de mimbre",
-  "linea": "aros",
-  "orden": 520,
-  "descripcion": "Medida: diámetro.",
-  "disponible": true,
-  "fotos": [],
   "medidas": [
     {
       "medida": "5 cm",
-      "precio": 413,
+      "precio": 550,
       "disponible": true
     },
     {
       "medida": "10 cm",
-      "precio": 488,
+      "precio": 650,
       "disponible": true
     },
     {
       "medida": "15 cm",
-      "precio": 600,
+      "precio": 800,
       "disponible": true
     },
     {
       "medida": "20 cm",
-      "precio": 675,
+      "precio": 900,
       "disponible": true
     },
     {
       "medida": "25 cm",
-      "precio": 750,
+      "precio": 1000,
       "disponible": true
     },
     {
       "medida": "30 cm",
-      "precio": 825,
+      "precio": 1100,
       "disponible": true
     },
     {
       "medida": "35 cm",
-      "precio": 1088,
-      "disponible": true
-    },
-    {
-      "medida": "40 cm",
       "precio": 1500,
       "disponible": true
     },
     {
+      "medida": "40 cm",
+      "precio": 2000,
+      "disponible": true
+    },
+    {
       "medida": "45 cm",
-      "precio": 1875,
+      "precio": 2500,
       "disponible": true
     },
     {
       "medida": "50 cm",
-      "precio": 2250,
+      "precio": 3000,
       "disponible": true
     },
     {
       "medida": "60 cm",
-      "precio": 3150,
+      "precio": 4200,
       "disponible": true
     },
     {
       "medida": "70 cm",
-      "precio": 4500,
+      "precio": 6000,
       "disponible": true
     },
     {
       "medida": "80 cm",
-      "precio": 6225,
+      "precio": 8300,
       "disponible": true
     },
     {
       "medida": "90 cm",
-      "precio": 8250,
+      "precio": 11000,
       "disponible": true
     },
     {
       "medida": "1 m",
-      "precio": 10125,
+      "precio": 13500,
       "disponible": true
     }
-  ]
+  ],
+  "disponible": true,
+  "linea": "aros",
+  "fotos": [
+    "/fotos/aros.jpeg"
+  ],
+  "descripcion": "Medida: diámetro.",
+  "orden": 520
 }
