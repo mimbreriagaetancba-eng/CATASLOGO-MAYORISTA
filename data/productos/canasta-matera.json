@@ -1,0 +1,16 @@
+{
+  "nombre": "Canasta Matera",
+  "medidas": [
+    {
+      "disponible": true,
+      "medida": "35 x 25 x 25 de alto",
+      "precio": 29250
+    }
+  ],
+  "disponible": true,
+  "linea": "mimbreria",
+  "fotos": [
+    "/fotos/canasta-matera.jpeg"
+  ],
+  "orden": 9999
+}
