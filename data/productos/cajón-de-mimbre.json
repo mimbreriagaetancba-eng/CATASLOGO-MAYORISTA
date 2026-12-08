@@ -1,0 +1,16 @@
+{
+  "nombre": "Cajón de mimbre",
+  "medidas": [
+    {
+      "disponible": true,
+      "medida": "40 ancho x 30 profundidad x 20 alto",
+      "precio": 29250
+    }
+  ],
+  "disponible": true,
+  "linea": "mimbreria",
+  "fotos": [
+    "/fotos/cajon-estandar.jpeg"
+  ],
+  "orden": 9999
+}
