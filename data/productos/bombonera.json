@@ -1,0 +1,16 @@
+{
+  "nombre": "Bombonera",
+  "medidas": [
+    {
+      "disponible": true,
+      "medida": "16 diámetro x 7 alto",
+      "precio": 9000
+    }
+  ],
+  "disponible": true,
+  "linea": "mimbreria",
+  "fotos": [
+    "/fotos/bombonera.jpeg"
+  ],
+  "orden": 9999
+}
