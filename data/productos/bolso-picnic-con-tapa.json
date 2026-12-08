@@ -1,17 +1,17 @@
 {
-  "nombre": "Bolso pícnic con tapa",
-  "linea": "mimbreria",
-  "orden": 34,
-  "descripcion": "",
-  "disponible": true,
-  "fotos": [
-    "/fotos/bolsos-1.jpg"
-  ],
+  "nombre": "Canasta pícnic con tapa",
   "medidas": [
     {
       "medida": "Unidad",
       "precio": 63750,
       "disponible": true
     }
-  ]
+  ],
+  "disponible": true,
+  "linea": "mimbreria",
+  "fotos": [
+    "/fotos/bolsos-1.jpg"
+  ],
+  "descripcion": "",
+  "orden": 34
 }
