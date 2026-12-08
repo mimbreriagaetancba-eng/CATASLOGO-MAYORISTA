@@ -1,32 +1,33 @@
 {
   "nombre": "Bandejas de mimbre",
-  "linea": "mimbreria",
-  "orden": 10,
-  "descripcion": "",
-  "disponible": true,
-  "fotos": [
-    "/fotos/bandejas-de-mimbre-1.jpg"
-  ],
   "medidas": [
     {
       "medida": "Mini 20 × 35 cm",
-      "precio": 11250,
+      "precio": 13500,
       "disponible": true
     },
     {
       "medida": "Chica 25 × 40 cm",
-      "precio": 14250,
+      "precio": 15750,
       "disponible": true
     },
     {
       "medida": "Mediana 30 × 45 cm",
-      "precio": 16500,
+      "precio": 18000,
       "disponible": true
     },
     {
       "medida": "Grande 35 × 50 cm",
-      "precio": 19500,
+      "precio": 21000,
       "disponible": true
     }
-  ]
+  ],
+  "disponible": true,
+  "linea": "mimbreria",
+  "fotos": [
+    "/fotos/bandejas-mimbre.png",
+    "/fotos/bandejas-mmbre-1.png"
+  ],
+  "descripcion": "",
+  "orden": 10
 }
